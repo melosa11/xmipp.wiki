@@ -1,0 +1,71 @@
+# Cuda Xmipp wiki
+## Content
+1. Profiling result
+2. Testing data
+3. Mapping of variables in models
+
+## 1. Profiling result
+Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [image](https://drive.google.com/file/d/1ofkJxe9qB9NBMp80AKa_rIbjgm96nU3X/view?usp=sharing) or [callgrind file](https://drive.google.com/file/d/1apbD8EHyvqVbJre5DEHFAmhG5faoIGrF/view?usp=sharing).
+
+## 2. Testing data
+**Simple data** ([link](https://drive.google.com/drive/folders/1CwGcvbR0nVIX6A8cBHUJfZygLZq4EKAJ?usp=sharing)): 
+
+./xmipp_cuda_forward_art_zernike3d  -i input_particles.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.01 --sigma "1.5" --niter 3
+
+[Expected result](https://drive.google.com/file/d/1swr2Po5ZF_jEhE-BLtjZ1Pb0616I0Mz_/view?usp=sharing)
+
+**Advanced data** ([link](https://drive.google.com/drive/folders/1oDC6B001Zodu-VcuSzSecd4zGezkc5pa?usp=sharing)): 
+
+./xmipp_cuda_forward_art_zernike3d -i particles.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.001000 --sigma "1.5" --niter 3
+
+[Expected result](https://drive.google.com/file/d/1hLut0vD3L-hKXonEl2o7b-DIWhTJHs61/view?usp=sharing)
+
+## 3. Mapping of variables in models
+**ForwardModel**
+| Variable name |  CPU Data type | CUDA Support |  Alternative Type |  Thesis type  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|gx, gy, gz 		| float 				| OK  |
+|VRecMask	 	| MultidimArray<int>			| ?|
+|img_idx 		| int 					| OK|
+|sigma 			| std::vector<float> | *float?		| ?|
+|sigma_mask		| float 				| OK|
+|it 			| std::vector<float>::iterator		| ?|
+|mP, mW, mV		| MultidimArray<float>			| ?	| float*
+|P, W			| std::vector<Image<float>>		| ?|
+|usesZernike		| bool					| OK|
+|k2, k2i2, r2		| int					| OK|
+|kr, ir, jr, rr		| float					| OK|
+|idx			| size_t				| OK|
+|vL1, vN, vL2, vM	| IVector				| ?	| int4*		| zshparams
+|l1, n, l2, m 		| int 					| OK|
+|zsph			| float					| OK|
+|clnm 			| std::vector<float> | *float?		| ?	| float3*	| clnm
+|idxY0, idxZ0 		| size_t				| OK|
+|r_x, r_y, r_z		| float					| OK|
+|pos			| std::array<float, 2>			| ?|
+|R			| Matrix2D<float>			| ?|
+|voxel_mV		| float					| OK|
+|iRmaxF			| float 				| OK			| kernel argument
+| loop_step               | int | OK
+
+**BackwardModel**
+| Variable name |  CPU Data type | CUDA Support |  Alternative Type |  Thesis type  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|gx, gy, gz 		| float 				| OK  |
+|mId, mV		        | MultidimArray<float>	| ?	| float*
+| sphMask                | MutlidimArray<int>        | ?    | int *
+|usesZernike		| bool					| OK|
+|k2, k2i2, r2		| int					| OK|
+|kr, ir, jr, rr		| float					| OK|
+|idx			        | size_t				| OK|
+|vL1, vN, vL2, vM	| IVector				| ?	| int4*		| zshparams
+|l1, n, l2, m 		| int 					| OK|
+|zsph			| float					| OK|
+|clnm 			| std::vector<float> | *float?		| ?	| float3*	| clnm
+|idxY0, idxZ0 		| size_t				| OK|
+|r_x, r_y, r_z		| float					| OK|
+|pos_x, pos_y		| float			| OK |
+|R			        | Matrix2D<float>			| ?|
+|RmaxDef               | float                      | OK |
+|Rmax
+|iRmaxF			| float 				| OK			| kernel argument
