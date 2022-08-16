@@ -1,8 +1,8 @@
 # Cuda Xmipp wiki
 ## Content
-1. Profiling result
-2. Testing data
-3. Mapping of variables in models
+1. [Profiling result](#1-profiling-result)
+2. [Testing data](2-testing-data)
+3. [Mapping of variables in models](#3-mapping-of-variables-in-models)
 
 ## 1. Profiling result
 Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [image](https://drive.google.com/file/d/1ofkJxe9qB9NBMp80AKa_rIbjgm96nU3X/view?usp=sharing) or [callgrind file](https://drive.google.com/file/d/1apbD8EHyvqVbJre5DEHFAmhG5faoIGrF/view?usp=sharing).
