@@ -68,3 +68,5 @@ Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [imag
 |RmaxDef               | float                      | OK |
 |Rmax
 |iRmaxF			| float 				| OK			| kernel argument
+
+***
