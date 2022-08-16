@@ -1,4 +1,3 @@
-# Cuda Xmipp wiki
 ## Content
 1. [Profiling result](#1-profiling-result)
 2. [Testing data](#2-testing-data)
