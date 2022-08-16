@@ -22,6 +22,8 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 [Expected result](https://drive.google.com/file/d/1hLut0vD3L-hKXonEl2o7b-DIWhTJHs61/view?usp=sharing)
 
 ## 3. Mapping of variables in models
+The following tables show the layout of the former and the future data types as planned before the actual rewriting of the code. Currently out of date as they were not updated since.
+
 **ForwardModel**
 | Variable name |  CPU Data type | CUDA Support |  Alternative Type |  Thesis type  |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
