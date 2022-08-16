@@ -1,7 +1,7 @@
 # Cuda Xmipp wiki
 ## Content
 1. [Profiling result](#1-profiling-result)
-2. [Testing data](2-testing-data)
+2. [Testing data](#2-testing-data)
 3. [Mapping of variables in models](#3-mapping-of-variables-in-models)
 
 ## 1. Profiling result
