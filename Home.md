@@ -7,6 +7,8 @@
 Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [image](https://drive.google.com/file/d/1ofkJxe9qB9NBMp80AKa_rIbjgm96nU3X/view?usp=sharing) or [callgrind file](https://drive.google.com/file/d/1apbD8EHyvqVbJre5DEHFAmhG5faoIGrF/view?usp=sharing).
 
 ## 2. Testing data
+The recommended program for viewing the results is [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/) or [Chimera](https://www.rbvi.ucsf.edu/chimera/).
+
 **Simple data** ([link](https://drive.google.com/drive/folders/1CwGcvbR0nVIX6A8cBHUJfZygLZq4EKAJ?usp=sharing)): 
 
 ./xmipp_cuda_forward_art_zernike3d  -i input_particles.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.01 --sigma "1.5" --niter 3
