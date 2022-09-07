@@ -11,7 +11,7 @@ Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [imag
 
 **NVIDIA Nsight system**
 
-Result of profiling _xmipp_cuda_forward_art_zernike3d_ can be found as [nsys-rep file](https://drive.google.com/file/d/1Fzhqqs4GuN4R-OKlDMWGthla6qVYnygn/view?usp=sharing).
+Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1Fzhqqs4GuN4R-OKlDMWGthla6qVYnygn/view?usp=sharing).
 
 ## 2. Testing data
 The recommended program for viewing the results is [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/) or [Chimera](https://www.rbvi.ucsf.edu/chimera/).
