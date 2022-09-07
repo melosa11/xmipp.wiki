@@ -9,11 +9,15 @@
 
 Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [image](https://drive.google.com/file/d/1ofkJxe9qB9NBMp80AKa_rIbjgm96nU3X/view?usp=sharing) or [callgrind file](https://drive.google.com/file/d/1apbD8EHyvqVbJre5DEHFAmhG5faoIGrF/view?usp=sharing).
 
+<br/>
+
 **NVIDIA Nsight system** (v2022.1.3.3+)
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1Fzhqqs4GuN4R-OKlDMWGthla6qVYnygn/view?usp=sharing).
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1G5uqwJLP1wbB1Fka9aqXxm0Vz0RRG1LX/view?usp=sharing).
+
+<br/>
 
 **NVIDIA Nsight compute** (v2022.1.0.0+)
 
@@ -24,11 +28,15 @@ Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can 
 ## 2. Testing data
 The recommended program for viewing the results is [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/) or [Chimera](https://www.rbvi.ucsf.edu/chimera/).
 
+<br/>
+
 **Simple data** ([link](https://drive.google.com/drive/folders/1CwGcvbR0nVIX6A8cBHUJfZygLZq4EKAJ?usp=sharing)): 
 
 ./xmipp_cuda_forward_art_zernike3d  -i input_particles.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.01 --sigma "1.5" --niter 3
 
 [Expected result](https://drive.google.com/file/d/1swr2Po5ZF_jEhE-BLtjZ1Pb0616I0Mz_/view?usp=sharing)
+
+<br/>
 
 **Advanced data** ([link](https://drive.google.com/drive/folders/1oDC6B001Zodu-VcuSzSecd4zGezkc5pa?usp=sharing)): 
 
