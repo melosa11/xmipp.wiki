@@ -9,7 +9,7 @@
 
 Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [image](https://drive.google.com/file/d/1ofkJxe9qB9NBMp80AKa_rIbjgm96nU3X/view?usp=sharing) or [callgrind file](https://drive.google.com/file/d/1apbD8EHyvqVbJre5DEHFAmhG5faoIGrF/view?usp=sharing).
 
-**NVIDIA Nsight system** (v2022.1.3.3-1c7b5f7+)
+**NVIDIA Nsight system** (v2022.1.3.3+)
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1Fzhqqs4GuN4R-OKlDMWGthla6qVYnygn/view?usp=sharing).
 
