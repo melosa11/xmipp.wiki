@@ -15,7 +15,7 @@ Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1G5uqwJLP1wbB1Fka9aqXxm0Vz0RRG1LX/view?usp=sharing).
 
-**NVIDIA Nsight compute**
+**NVIDIA Nsight compute** (works with version 2022.1.0.0 or newer)
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [ncu-rep file](https://drive.google.com/file/d/1Wvjx32OIvY4MDojPIjVZ2YkewZLGwBju/view?usp=sharing).
 
