@@ -25,6 +25,8 @@ Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be
 
 Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can be found as [ncu-rep file](https://drive.google.com/file/d/1SnFPJUAoE0Mz8IdWD-wpt4pY5NFF_yEt/view?usp=sharing).
 
+Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ and one _iteration_ with _memory and compute statistics_ can be found as [ncu-rep file](https://drive.google.com/file/d/1z0RxOJI1uo5uJktx8JyBAfJpRLN7BVyz/view?usp=sharing).
+
 ## 2. Testing data
 The recommended program for viewing the results is [ChimeraX](https://www.rbvi.ucsf.edu/chimerax/) or [Chimera](https://www.rbvi.ucsf.edu/chimera/).
 
