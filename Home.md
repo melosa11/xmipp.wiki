@@ -13,9 +13,9 @@ Result of profiling _xmipp_parallel_forward_art_zernike3d_ can be found as [imag
 
 **NVIDIA Nsight system** (v2022.1.3.3+)
 
-Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1Fzhqqs4GuN4R-OKlDMWGthla6qVYnygn/view?usp=sharing).
+Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _simple data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1HI7x_DGgK8Wp_I01eNgW7uO7t04o5i1N/view?usp=sharing).
 
-Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1G5uqwJLP1wbB1Fka9aqXxm0Vz0RRG1LX/view?usp=sharing).
+Result of profiling _xmipp_cuda_forward_art_zernike3d_ with _advanced data_ can be found as [nsys-rep file](https://drive.google.com/file/d/1XbziJGKT8ETFaKX7Yu_1TeZPPt6vyd6F/view?usp=sharing).
 
 <br/>
 
