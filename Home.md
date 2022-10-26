@@ -60,7 +60,7 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 
 ./xmipp_cuda_forward_art_zernike3d -i particles_150k.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000010 --sigma "1.5" --niter 10
 
-[Expected result (TBD)]
+Expected result (TBD)
 
 <br/>
 
@@ -68,7 +68,7 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 
 ./xmipp_cuda_forward_art_zernike3d  -i particles_3000k.xmd -o final_reconstruction.mrc --odir . --step 2 --regularization 0.000010 --sigma "1.5" --niter 13
 
-[Expected result (TBD)]
+Expected result (TBD)
 
 ## 3. Mapping of variables in models
 The following tables show the layout of the former and the future data types as planned before the actual rewriting of the code. Currently out of date as they were not updated since.
