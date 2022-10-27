@@ -56,6 +56,14 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 
 <br/>
 
+**Real data with Zernike usage** ([link](https://drive.google.com/drive/folders/1kg7cQA4-rle3ScArPDNdg9vO04bdD5Tz?usp=sharing)):
+
+./xmipp_cuda_forward_art_zernike3d -i corrected_particles.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000100 --sigma "1.5" --niter 13 --useZernike --l1 3 --l2 2
+
+[Expected result](https://drive.google.com/file/d/1ec2YtEsiNB_CZ6u2_IfIo26Wtux8m3us/view?usp=sharing)
+
+<br/>
+
 **Apoferritine 150k images**
 
 ./xmipp_cuda_forward_art_zernike3d -i particles_150k.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000010 --sigma "1.5" --niter 10
