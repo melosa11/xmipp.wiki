@@ -64,7 +64,7 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 
 <br/>
 
-**Apoferritine 150k images**
+**Apoferritine 150k images** (dherreros/Datasets/Apoferritine):
 
 ./xmipp_cuda_forward_art_zernike3d -i particles_150k.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000010 --sigma "1.5" --niter 10
 
@@ -72,7 +72,7 @@ The recommended program for viewing the results is [ChimeraX](https://www.rbvi.u
 
 <br/>
 
-**Apoferritine 3000k images**
+**Apoferritine 3000k images** (dherreros/Datasets/Apoferritine):
 
 ./xmipp_cuda_forward_art_zernike3d  -i particles_3000k.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000010 --sigma "1.5" --niter 13
 
