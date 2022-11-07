@@ -74,7 +74,7 @@ Expected result (TBD)
 
 **Apoferritine 3000k images**
 
-./xmipp_cuda_forward_art_zernike3d  -i particles_3000k.xmd -o final_reconstruction.mrc --odir . --step 2 --regularization 0.000010 --sigma "1.5" --niter 13
+./xmipp_cuda_forward_art_zernike3d  -i particles_3000k.xmd -o final_reconstruction.mrc --odir ./ --step 2 --regularization 0.000010 --sigma "1.5" --niter 13
 
 Expected result (TBD)
 
